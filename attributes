@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>HTML Attributes</title>
+</head>
+<body>
+  <h1>Common HTML Attributes</h1>
+  <p id="para1" class="highlight" title="Tooltip example">This paragraph uses id, class, and title.</p>
+  <a href="https://example.com" target="_blank">Link with target="_blank"</a><br>
+  <img src="https://via.placeholder.com/100" alt="Placeholder image" /><br>
+  <p lang="ar" dir="rtl">مرحبا هذا مثال بالعربية.</p>
+  <p><a href="index.html">Back to Hub</a></p>
+</body>
+</html>
